@@ -60,7 +60,7 @@ The project is built as a Data Structures and Algorithms exercise: all records a
 
 | Role | Username | Password |
 |---|---|---|
-| Admin | admin | admin123 |
+| Admin | admin | admin*** |
 
 Tourist and company accounts can be created from the login screen. These credentials are for demonstration only.
 
